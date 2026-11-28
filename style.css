@@ -1,0 +1,137 @@
+
+/* Basic styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body design */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #74ebd5, #ACB6E5);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Main container */
+.container {
+    background-color: white;
+    width: 90%;
+    max-width: 450px;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Main heading */
+h1 {
+    color: #183153;
+    margin-bottom: 12px;
+    font-size: 28px;
+}
+
+.container p {
+    color: #555;
+    margin-bottom: 20px;
+}
+
+/* Search box */
+.search-box {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+/* Input field */
+input {
+    flex: 1;
+    min-width: 0;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    outline: none;
+    font-size: 15px;
+}
+
+/* Search button */
+button {
+    padding: 12px 18px;
+    background-color: #2476d2;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background-color: #1455a0;
+}
+
+/* Weather information */
+#weatherResult {
+    background-color: #eef6ff;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+#weatherResult h2 {
+    color: #183153;
+    margin-bottom: 12px;
+}
+
+#weatherResult p {
+    color: #444;
+    margin-bottom: 0;
+}
+
+/* Mobile responsive design */
+@media (max-width: 400px) {
+    .container {
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 23px;
+    }
+
+    button {
+        padding: 12px;
+    }
+}
+
+/* Improved 3-Day Forecast */
+
+.forecast-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
+
+.forecast-card {
+    flex: 1;
+    min-width: 110px;
+    background: white;
+    padding: 15px 8px;
+    border-radius: 12px;
+    border: 1px solid #d5e4f5;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.06);
+}
+
+.forecast-card h3 {
+    font-size: 13px;
+    color: #183153;
+    margin-bottom: 12px;
+}
+
+.forecast-card p {
+    font-size: 13px;
+    margin-bottom: 8px;
+    color: #444;
+}
